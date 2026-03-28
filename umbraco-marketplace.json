@@ -1,0 +1,54 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "TipTap Markdown Import",
+  "AlternatePackageNames": [
+    "TipTap Markdown Import",
+    "Markdown Import",
+    "Paste Markdown"
+  ],
+  "AuthorDetails": {
+    "Name": "Andy Boot",
+    "Description": "Andy is a Senior Web Developer, Umbraco Certified Master, and Umbraco MVP with more than 10 years of .NET development experience focused on CMS platforms including Umbraco.",
+    "Url": "https://github.com/AndyBoot",
+    "ImageUrl": "https://github.com/AndyBoot.png",
+    "Contributors": [
+      {
+        "Name": "Andy Boot",
+        "Url": "https://github.com/AndyBoot"
+      }
+    ],
+    "SyncContributorsFromRepository": true
+  },
+  "Category": "Editor Tools",
+  "Description": "Adds a Paste Markdown action to the Umbraco TipTap Rich Text Editor so editors can import Markdown into rich text fields as HTML content.",
+  "LicenseTypes": [
+    "Free"
+  ],
+  "DocumentationUrl": "https://github.com/AndyBoot/Umbraco.Community.TipTap.MarkdownImport",
+  "IssueTrackerUrl": "https://github.com/AndyBoot/Umbraco.Community.TipTap.MarkdownImport/issues",
+  "PackageType": "Package",
+  "Tags": [
+    "Umbraco",
+    "TipTap",
+    "Markdown",
+    "Rich Text Editor",
+    "RTE",
+    "Backoffice",
+    "Editor Tools",
+    "Content Editing"
+  ],
+  "Screenshots": [
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/AndyBoot/Umbraco.Community.TipTap.MarkdownImport/main/images/screenshot1.png",
+      "Caption": "TipTap toolbar action"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/AndyBoot/Umbraco.Community.TipTap.MarkdownImport/main/images/screenshot2.png",
+      "Caption": "Paste Markdown modal"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/AndyBoot/Umbraco.Community.TipTap.MarkdownImport/main/images/screenshot3.png",
+      "Caption": "Imported / Conversion result"
+    }
+  ]
+}

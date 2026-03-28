@@ -1,0 +1,14 @@
+{
+  "id": "Umbraco.Community.TipTap.MarkdownImport",
+  "name": "Umbraco Community TipTap Markdown Import",
+  "version": "17.0.0",
+  "allowTelemetry": true,
+  "extensions": [
+    {
+      "name": "Umbraco Community TipTap Markdown Import Bundle",
+      "alias": "Umbraco.Community.TipTap.MarkdownImport.Bundle",
+      "type": "bundle",
+      "js": "/App_Plugins/Umbraco.Community.TipTap.MarkdownImport/umbraco-community-tiptap-markdown-import.js"
+    }
+  ]
+}

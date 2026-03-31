@@ -8,8 +8,8 @@
     <IncludeRazorContentInPack>true</IncludeRazorContentInPack>
     <StaticWebAssetBasePath>App_Plugins/Umbraco.Community.TipTap.MarkdownImport</StaticWebAssetBasePath>
     <PackageId>Umbraco.Community.TipTap.MarkdownImport</PackageId>
-    <Version>17.0.0</Version>
-    <PackageVersion>17.0.0</PackageVersion>
+    <Version>17.0.1</Version>
+    <PackageVersion>17.0.1</PackageVersion>
     <Title>Umbraco Community TipTap Markdown Import</Title>
     <Description>Add a Paste Markdown action to the Umbraco TipTap rich text editor and import Markdown into rich HTML content.</Description>
     <Authors>Andy Boot</Authors>
@@ -23,6 +23,10 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <DefaultItemExcludes>$(DefaultItemExcludes);Client\node_modules\**;Client\.vite-temp\**</DefaultItemExcludes>
   </PropertyGroup>
+
+  <ItemGroup>
+	<PackageReference Include="Umbraco.Cms" Version="17.*" />
+  </ItemGroup>
 
   <ItemGroup>
     <Content Remove="Client\package.json" />
